@@ -1,0 +1,9 @@
+export { AuthController } from './authController';
+export { TicketController } from './ticketController';
+export { MyTicketController } from './myTicketController';
+export { KBController } from './kbController';
+export { ChatController } from './chatController';
+export { CannedResponseController } from './cannedResponseController';
+export { SLAPolicyController } from './slaPolicyController';
+export { DashboardController } from './dashboardController';
+export { UserController } from './userController';
